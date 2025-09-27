@@ -1,0 +1,15 @@
+[
+{
+  "modid": "concrete1710",
+  "name": "Concrete 1.7.10",
+  "description": "Implements concrete in version 1.7.10.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["1392year"],
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
